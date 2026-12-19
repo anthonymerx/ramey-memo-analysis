@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+Replication/original/*.raw
+Replication/original/*.font
+Replication/original/*.npy
+Replication/original/bands.dat
+Replication/original/audit.json
+Replication/original/mapping.json
+Replication/original/cells.json

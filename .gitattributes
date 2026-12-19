@@ -1,0 +1,11 @@
+# Preserve the byte-for-byte checksums in the replication manifest across platforms.
+Replication/** -text
+*.png binary
+*.jpg binary
+*.npz binary
+*.pdf binary
+*.zip binary
+README.md -text
+Alt-text.txt -text
+.gitignore text eol=lf
+.gitattributes text eol=lf
