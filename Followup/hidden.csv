@@ -1,0 +1,9 @@
+copy,left,right,method,pitch,cutoff,max_y_change,default_span,matches,settings
+A,1750,2200,trace,38.825,24.2927,15.62,-X-------X-,0,15
+A,1750,2200,straight,38.825,24.2927,9.09,-XX-XX-XXX-,4,15
+A,1660,2290,trace,38.825,24.3496,25.04,-----------,0,15
+A,1660,2290,straight,38.825,24.3496,14.25,----XX-XXX-,0,15
+B,1750,2200,trace,38.8,44.321,4.0,-XXXXX-XXX-,13,15
+B,1750,2200,straight,38.8,44.321,7.83,-XX-XX-XXX-,6,15
+B,1660,2290,trace,38.8,44.321,8.08,-XXXXX-XXX-,8,15
+B,1660,2290,straight,38.8,44.321,14.43,-----X-XXX-,0,15

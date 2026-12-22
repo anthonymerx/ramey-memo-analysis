@@ -1,0 +1,11 @@
+first,second,correlation
+A,B,0.689
+A,All-55B,0.715
+A,All-70B,0.71
+A,All-95B,0.708
+B,All-55B,0.847
+B,All-70B,0.841
+B,All-95B,0.753
+All-55B,All-70B,0.969
+All-55B,All-95B,0.821
+All-70B,All-95B,0.806

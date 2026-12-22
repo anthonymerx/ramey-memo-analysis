@@ -1,5 +1,8 @@
 # Preserve the byte-for-byte checksums in the replication manifest across platforms.
 Replication/** -text
+Followup/** -text
+Experiment/** text eol=lf
+Negative/** text eol=lf
 *.png binary
 *.jpg binary
 *.npz binary
