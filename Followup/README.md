@@ -90,7 +90,7 @@ With the original rounded scores at slots 9-15, exactly one single-letter omissi
 
 ## Period letters and known text
 
-[David Rudiak](https://www.roswellproof.com/Methods.html) previously used the Dallas FBI message among his period examples. The main comparison samples two separately dated teletypes from [FBI UFO files, part 2, PDF pages 5 and 6, The Black Vault mirror](https://documents2.theblackvault.com/documents-5/ufos/fbi/ufo2.pdf#page=5). The [FBI Vault](https://vault.fbi.gov/Roswell%20UFO/Roswell%20UFO%20Part%2001%20%28Final%29/view) also catalogs the Dallas document. Pagination, compression and annotations can vary across copies. These two documents do not identify the machine used for the photographed page. No Model 15 or 19 identification is assumed.
+[David Rudiak](http://www.roswellproof.com/Methods.html) previously used the Dallas FBI message among his period examples. The main comparison samples two separately dated teletypes from [FBI UFO files, part 2, PDF pages 5 and 6, The Black Vault mirror](https://documents2.theblackvault.com/documents-5/ufos/fbi/ufo2.pdf#page=5). The [FBI Vault](https://vault.fbi.gov/Roswell%20UFO/Roswell%20UFO%20Part%2001%20%28Final%29/view) also catalogs the Dallas document. Pagination, compression and annotations can vary across copies. These two documents do not identify the machine used for the photographed page. No Model 15 or 19 identification is assumed.
 
 | Source in the specified PDF | Role | Manually selected samples |
 | --- | --- | ---: |
