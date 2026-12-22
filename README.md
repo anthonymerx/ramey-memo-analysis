@@ -44,4 +44,8 @@ python Replication/study_check.py
 
 The offline check verifies the file hashes and reproduces the tables from the supplied samples and letter scores. For a full run from the two JPEGs, see the [image processing instructions](Replication/original/README.md). The [replication notes](Replication/README.md) document the assumptions, source credits and optional word-list check.
 
-Original text and analysis © 2026 Anthony Mercer. Third-party material retains its own [attribution and terms](Replication/README.md#sources).
+## Terms
+
+Copyright © 2026 Anthony Mercer where applicable. Original code and tests are available under the [MIT License](LICENSE). Original text, tables and charts are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reuse, adaptation and independent testing are welcome.
+
+The photograph, the scans and everything cut from them keep their own terms. That includes the image files, the pixel arrays (`.npz`) and the figures that show the memo. Copy B and the 2015 scans are CC BY-NC 4.0. See the [sources](Replication/README.md#sources) and the [scan credits](Negative/README.md#the-files).

@@ -129,4 +129,4 @@ python Negative/survey.py american-english --measured
 python Negative/blur.py
 ```
 
-`FOLDER` holds the TIFF files. The two word lists are described in the [follow-up](../Followup/README.md#reproduction). The archive note asked for the existing control points. Those link copies A and B only, so the protocol used an automatic search instead. It was first tested on a tilted, mirrored and noisy version of copy A, which it recovered to within 0.1 pixel. The full-page search for the memo was rewritten once for speed before any scan was opened. Analysis by AI (Claude) for the author.
+`FOLDER` holds the TIFF files. The two word lists are described in the [follow-up](../Followup/README.md#reproduction). The archive note asked for the existing control points. Those link copies A and B only, so the protocol used an automatic search instead. It was first tested on a tilted, mirrored and noisy version of copy A, which it recovered to within 0.1 pixel. The full-page search for the memo was rewritten once for speed before any scan was opened. AI assisted with the analysis.
